@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "eastus2"
+    },
+    "environmentName": {
+      "value": "prod"
+    },
+    "subscriptionId": {
+      "value": "c2fa40f5-6ea4-4b62-9dd9-820aa857dd6a"
+    },
+    "resourceGroupName": {
+      "value": "tinylink-rg"
+    }
+  }
+}
